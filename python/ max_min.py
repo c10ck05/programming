@@ -1,0 +1,1 @@
+i=input;i();*i,=map(int,i().split());print(min(i),max(i))
